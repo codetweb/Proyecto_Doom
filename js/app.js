@@ -41,6 +41,15 @@ yesBtn.addEventListener('click', () => {
   noBtn.disabled = true;
   noBtn.textContent = 'Misión cumplida';
   launchGreenConfetti();
+
+  // CAMBIA este número por tu WhatsApp: código de país + número,
+  // sin el signo +, espacios ni guiones. Ejemplo de Bolivia: 591XXXXXXXX.
+  const miWhatsApp = '59173794112';
+  const mensaje = '¡Hola! Acepto la misión. ¡Nos vemos el 23 de diciembre para Avengers: Doomsday!';
+  const enlaceWhatsApp = `https://wa.me/${miWhatsApp}?text=${encodeURIComponent(mensaje)}`;
+
+  // Abre WhatsApp en otra pestaña para que la invitación siga mostrando la aceptación.
+  window.open(enlaceWhatsApp, '_blank', 'noopener,noreferrer');
 });
 
 noBtn.addEventListener('click', () => {

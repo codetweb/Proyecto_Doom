@@ -1,0 +1,19 @@
+ACTUALIZACIÓN: AVISO POR WHATSAPP
+
+Antes de subir los archivos a GitHub Pages:
+
+1. Abre js/app.js.
+2. Busca esta línea:
+   const miWhatsApp = '591XXXXXXXX';
+3. Reemplaza 591XXXXXXXX por tu número completo de WhatsApp.
+   Para Bolivia, empieza con 591. Escribe solo números, sin +, espacios ni guiones.
+4. Guarda el archivo.
+5. Sube la carpeta/archivos actualizados a tu repositorio de GitHub Pages.
+
+Cuando Gricelda pulse «¡SÍ, VAMOS!»:
+- seguirá apareciendo el mensaje de misión aceptada y los confetis;
+- se abrirá WhatsApp en otra pestaña con el mensaje preparado;
+- ella deberá pulsar «Enviar» para que recibas el mensaje.
+
+Importante: el navegador puede preguntar si permite abrir una pestaña o WhatsApp.
+La página no envía el mensaje por sí sola; la persona debe confirmar el envío.
